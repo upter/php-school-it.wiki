@@ -1,4 +1,6 @@
 Thank you to choose Upter to learn Php as well. I apologize but the Course is still in Italian Language, so feel free to contribute with your mother tongue language making a fork!
+***
+Grazie per aver scelto un corso Upter per imparare il Php. (Scuse sulla lingua della guida). Senti libero di voler ampliare questa guida come vuoi attraverso un Fork.
 
 ## Introduzione al Php
 
