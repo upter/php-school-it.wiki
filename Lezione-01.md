@@ -1,7 +1,7 @@
 # 01. Lezione
 ## Installare l'ambiente di lavoro
 
-*La lezione all'Upter è sicuramente più esaustiva e **vedere e fare** di certo permette di seguire meglio queste dispense.*
+*La lezione all'Upter è sicuramente più esaustiva e __vedere & fare__ di certo permette di seguire meglio queste dispense.*
 
 Per iniziare a lavorare subito su progetti Php seguendo quelle che sono le Best Practices ad oggi in vigore è possibile seguire molteplici strade:
 
