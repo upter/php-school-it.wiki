@@ -13,3 +13,7 @@ In un sito statico (dove per statico non si intendono le *animazioni*, ma è ine
   * **Statica** - *http://localhost/specific_file.txt* | *http://localhost/index.html* | *http://localhost/img/file.jpg*
   * **Dinamica** - *http://localhost/it/2014/titolo-articolo* | *http://localhost/about-us* | *http://localhost/img/id_file/crop_size/file.jpg*
   
+> Ad ogni modo per **Statico** intendiamo che il file non viene generato via script, ma esiste e risiede in una cartella specifica del server.
+
+Apache in Linux all'avvia ha una cartella specifica per l'indirizzo **hppt://127.0.0.1/**. La cartella in questione è: **/var/www**. E' possibile cambiare tale cartella in qualsiasi momento attraverso la creazione di Virtualhost o modificando i settaggi di Apache. I settaggi di Apache si trovano sotto **/etc/apache** ed è necessario essere loggati come *sudo/amministratori* per "toccare" quei file.
+
