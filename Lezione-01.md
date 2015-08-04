@@ -41,4 +41,21 @@ sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-gd php5-common ph
 ```
 >Per capire le librerie che abbiamo installato: cUrl (serve per leggere via script pagine HTML e fare richieste Http), mentre GD serve per elaborare le immagini via script, quindi ridimensionare immagini uploadate.
 
+#### Installiamo PhpMyAdmin
+In primo luogo PhpMyAdmin è un'interfaccia web che permette di interfacciarsi a MySQL (MySQL funziona da Riga di Comando). Seguire le istruzioni ed impostare:
 
+  * Username e Password di MySQL
+  * Server Apache
+
+```
+sudo apt-get update
+sudo apt-get install phpmyadmin
+```
+
+A chiusura installazione è raccomandabile installare e ricaricare Apache:
+```
+sudo php5enmod mcrypt
+sudo service apache2 restart
+```
+
+**Alla prossima Lezione!**
