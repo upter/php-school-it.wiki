@@ -15,5 +15,71 @@ In un sito statico (dove per statico non si intendono le *animazioni*, ma è ine
   
 > Ad ogni modo per **Statico** intendiamo che il file non viene generato via script, ma esiste e risiede in una cartella specifica del server.
 
-Apache in Linux all'avvia ha una cartella specifica per l'indirizzo **hppt://127.0.0.1/**. La cartella in questione è: **/var/www**. E' possibile cambiare tale cartella in qualsiasi momento attraverso la creazione di Virtualhost o modificando i settaggi di Apache. I settaggi di Apache si trovano sotto **/etc/apache** ed è necessario essere loggati come *sudo/amministratori* per "toccare" quei file.
+Apache in Linux all'avvia ha una cartella specifica per l'indirizzo **hppt://127.0.0.1/**. La cartella in questione è: **/var/www**. E' possibile cambiare tale cartella in qualsiasi momento attraverso la creazione di Virtualhost o modificando i settaggi di Apache. I settaggi di Apache si trovano sotto **/etc/apache2** ed è necessario essere loggati come *sudo/amministratori* per "toccare" quei file.
+
+### Configurare un VirtualHost per accogliere un nostro Progetto
+
+Occorrono 3 semplici passaggi:
+  * Creare un file in /etc/apache2/sites-availables
+  * Caricare la nuova configurazione
+  * Riavviare Apache2
+
+#### Creiamo il file Apache per il nostro progetto
+
+Il file sarà: **/etc/apache2/sites-availables/nostro_progetto.conf**
+E qui sotto abbiamo un esempio generico di Configurazione.
+
+```
+<VirtualHost *:80>
+
+    # Questo è un commento!
+
+    Servername mioprogetto.dev
+    Alias *.mioprogetto.dev
+    Root /home/tuo_user/mio_progetto/public_html
+    
+    # In alcuni casi viene usata anche la cartella /web come in Silex
+    # Root /home/tuo_user/mio_progetto/web
+    
+    <Directory /home/tuo_user/mio_progetto/public_html>
+        
+    </Directory>
+    
+    ErrorLog ${APACHE_LOG_DIR}/mio_progetto/error.log
+    CustomLog ${APACHE_LOG_DIR}/mio_progetto/access.log combined
+    
+</VirtualHost>
+```
+
+#### Carichiamo la nuova Configurazione
+
+Basterà andare su **Terminale**
+
+```
+sudo a2ensite nostro_progetto
+```
+
+#### Riavviamo Apache2
+
+Basterà andare su **Terminale**
+
+```
+sudo service apache2 reload
+```
+
+### Conclusioni - Setup Prima Parte
+
+> Per concludere nel nostro specifico caso sarà necessario quest'ultimo passaggio
+
+Aprire il file **/etc/hosts** sempre come amministratori ed aggiungere a fine file:
+
+```
+127.0.0.1       mio_progetto.dev
+192.168.1.134   mio_progetto.dev
+
+```
+
+> Dove per l'Ip è da considerare quello della VM che abbiamo in uso, sarà quindi obligatorio assegnare un indidizzo Ip univoco a la macchina che usiamo nel nostro progetto. Nel caso invece lavoriamo su un Pc con già Linux installato e quindi non necessitiamo di VM, sarà utile il 127.0.0.1 che altro non è che il nostro localhost.
+
+### La programmazione procedurale e sintassi del PHP
 
