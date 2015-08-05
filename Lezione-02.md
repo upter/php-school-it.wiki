@@ -185,4 +185,94 @@ I cicli permettono di eseguire un comando molteplici volte. Vengono usati genera
         echo $value . " ";
     }
     // Stamperà "ciao Mondo "
+    
+    // Se necessitiamo di avere anche il nome della chiave
+    foreach ($mydata_sample_three as $key => $value) {
+        echo "La chiave: " . $key . ". E il valore: " . $value . "<br />";
+    }
 ```
+
+**While**
+```PHP
+    $value = 0;
+    while ($value <= 10) {
+    
+        // Per non sbagliare occorre necessariamente fare a mano ciò che il for incorpora tra le parentesi. Quindi a prima di chiudere il While è necessario aggiungere una delle seguenti variabili, il risultato non cambia
+        
+        // $value = $value + 1; equivale a $value++;
+        // $balue += 1; equivale a $value++
+        $value++;
+    }
+```
+
+#### Le Condizioni
+
+Queste sono le classiche operazioni logiche che verbalmente indichiamo con Se/If e di fatto permettono di differenziare il comportamento della nostra applicazione o script
+
+```PHP
+    $var = "SI!";
+    if ($var == "SI!") {
+        echo "La variabile è corretta!";
+    }
+    
+    // altrimenti non esegue nulla
+    // se abbiamo necessità possiamo usare else o else if
+    
+    if ($var == "SI!") {
+        echo "Oh..." . $var;
+    } else {
+        echo "Oh NO!";
+    }
+    
+    // ma è possibile concatenare anche più opzioni
+    
+    if ($var == "SI!") {
+        echo "Oh..." . $var;
+    } elseif ($var == "Forse..") {
+        echo "Il forse no!";
+    } //else {
+        // quest'ultimo else può essere omesso ad esempio
+    //}
+
+```
+
+> **Attenzione**: non dimentichiamoci degli **Operatori**!
+
+**Gli Operatori**
+
+Nelle condizioni è possibile combinare una serie di affermazioni di tipo: "**Se** questa **var** è vera **E** altra anche usare il seguente codice **Altrimenti** usare questo altro codice".
+Ma è possibile dire anche: "**Se** questa **var** è vera **O** questa altra variabile anche usare il seguente codice **Altrimenti** usare questo altro codice"
+
+```PHP
+    // if (condizione AND condizione)
+    // if (condizione && condizione)
+    if (3 < 5 AND 100 < 350) {
+        // se sono vere tutte e due le condizioni
+    } else {
+        // in tutti gli altri casi
+    }
+    
+    // if (condizione OR condizione)
+    // if (condizione || condizione)
+    if (3 < 5 OR 100 < 350) {
+        // se solo una delle due condizioni è vera
+    } elseif (3 < 5) {
+        // solo nel caso di questa condizione
+    }
+```
+
+> Scrivere AND o OR è uguale a scrivere && ||
+
+**Operatori Ternari e Condizioni su una riga**
+
+```PHP
+
+    $mia = "Luca";
+    echo ($mia == 'Luca') ? 'Ciao ' . $mia : 'Ciao a tutti';
+    // stampa "Ciao Luca"
+    
+    $mia = "Giraffa";
+    echo ($mia == 'Luca') ? 'Ciao ' . $mia : 'Ciao a tutti';
+    // stampa "Ciao a tutti"
+```
+
