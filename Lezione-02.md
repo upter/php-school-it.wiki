@@ -152,3 +152,37 @@ Gli array sono variabili che contengono molteplici dati:
     echo $mydatas_sample_three['my_sec_val'] . "! :)"; // Stamperà a video "Mondo! :)"
 
 ```
+
+#### I Cicli
+
+I cicli permettono di eseguire un comando molteplici volte. Vengono usati generalmente per mostrare a video tutti i valori di un array, ma anche per semplici operazioni.
+
+```PHP
+
+    for ($loop = 1; $loop <= 30; $loop++ ) {
+        echo $loop . "<br />";
+    }
+
+```
+
+> *for (numero_base, condizione, tipo_di_operazione)*
+> **numero_base**: è un qualsiasi valore numerico da cui partire per l'iterazione del ciclo.
+> **condizione**: se la condizione è vera o entro i limiti l'iterazione continua
+> **tipo_di_operazione**: se utilizziamo $loop++ ad ogni ciclo verrà aggiunta una unità, se utilizziamo $loop-- verrà sottratta (**Attenzione**: i cicli possono arrivare ad essere infiniti mandando in crash la pagina web)
+
+**Altri esempi**:
+
+```PHP
+    for ($date = 1994; $date >= 1983; $date--) {
+        echo $date . ", ";
+    }
+    // Stamperà 1994, 1993, 1992... fino al 1983,
+```
+
+**Foreach**:
+```PHP
+    foreach ($mydata_sample_three as $value) {
+        echo $value . " ";
+    }
+    // Stamperà "ciao Mondo "
+```
