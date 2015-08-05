@@ -110,3 +110,20 @@ Le variabili sono dei contenitori dove salvare ed eventualmente elaborare dei va
     echo "Hello " . $mia_var; // Stampiamo a video
 ?>
 ```
+
+A differenza di altri linguaggi più tipizzati il php è relativamente semplice se non usiamo le virgolette possiamo assegnare alla variabile un valore numerico:
+
+```PHP
+    $totale = 13;
+    
+    // Potrmo volerlo dividere per 2
+    
+    $result = $totale / 2;
+    echo $result; // e stampare a video il risultato
+    
+    // Oppure vorremo arrotondarlo
+    $result = ceil($result);
+    
+    echo $result; // e stampare a video il risultato
+
+```
