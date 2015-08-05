@@ -83,3 +83,30 @@ Aprire il file **/etc/hosts** sempre come amministratori ed aggiungere a fine fi
 
 ### La programmazione procedurale e sintassi del PHP
 
+In questa sezione vediamo brevemente la sintassi del php e la programmazione procedurale ed è suddivisa in varie sottosezioni:
+
+  * Variabili
+  * Array
+  * Cicli
+  * Condizioni
+  * Funzioni
+  * Require e Include
+  * GET e POST
+  
+> Questa sezione può essere considerata un bignami del Php, per avere una visione ed uno studio completo su internet trovate corsi completi e completamente free che offrono una base per imparare, oltre che la Documentazione Ufficiale.
+
+Prima di iniziare occorre creare nella nostra web directory creare un file index.php, essendo **Procedurale** non abbiamo esigenze particolari, ma solo di raggiungere via browser il file che stiamo lavorando.
+
+#### Le Variabili
+
+Le variabili sono dei contenitori dove salvare ed eventualmente elaborare dei valori. Iniziamo col nostro primo esempio Helloworld.
+
+```PHP
+<?php 
+    // Questo è un commento, non sarà visibile e serve per migliorare la comprensione del codice
+    // <?php ...tuo_script... ?> è un tag che indica al server di elaborare ciò che segue attraverso Php, come ogni Tag va aperto e va chiuso
+    
+    $mia_var = "Mondo"; // creiamo la variabile e gli assegnamo il valore "Mondo"
+    echo "Hello " . $mia_var; // Stampiamo a video
+?>
+```
