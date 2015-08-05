@@ -104,7 +104,7 @@ Le variabili sono dei contenitori dove salvare ed eventualmente elaborare dei va
 ```PHP
 <?php 
     // Questo è un commento, non sarà visibile e serve per migliorare la comprensione del codice
-    // <?php ...tuo_script... ?> è un tag che indica al server di elaborare ciò che segue attraverso Php, come ogni Tag va aperto e va chiuso
+    // <?php ...tuo_script... è un tag che indica al server di elaborare ciò che segue attraverso Php, come ogni Tag va aperto e va chiuso
     
     $mia_var = "Mondo"; // creiamo la variabile e gli assegnamo il valore "Mondo"
     echo "Hello " . $mia_var; // Stampiamo a video
