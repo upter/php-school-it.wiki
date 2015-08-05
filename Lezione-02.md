@@ -123,7 +123,32 @@ A differenza di altri linguaggi più tipizzati il php è relativamente semplice 
     
     // Oppure vorremo arrotondarlo
     $result = ceil($result);
-    
     echo $result; // e stampare a video il risultato
+    
+    // o addirittura concatenare il tutto e aggiungere altre operazioni che seguono le regole matematiche
+    $totale = 28;
+    $result = (ceil($totale / 2) * 3 - 1) / 3;
+
+```
+
+#### Gli Array
+
+Gli array sono variabili che contengono molteplici dati:
+
+```PHP
+
+    $mydatas_sample_one = array(3, 4, 7, 8);
+    $mydatas_sample_two = [3, 4, 7, 8]; // nuovo delle ultime versioni di Php, equivale alla prima riga
+    $mydatas_sample_three = array(
+        "my_val" => "ciao",
+        "my_sec_val" => "Mondo"
+        );
+
+    // Stampare a video gli array
+    echo $mydatas_sample_one; // genera errore
+    echo $mydatas_sample_one[0]; // stampa 3 a video, la numerazione è crescente e parte da 0!
+    echo $mydatas_sample_two[3]; // stampa 8 a video
+    echo $mydatas_sample_three[0]; // genera errore, perché abbiamo dato un valore alla chiave.
+    echo $mydatas_sample_three['my_sec_val'] . "! :)"; // Stamperà a video "Mondo! :)"
 
 ```
