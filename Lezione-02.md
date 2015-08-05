@@ -276,3 +276,96 @@ Ma è possibile dire anche: "**Se** questa **var** è vera **O** questa altra va
     // stampa "Ciao a tutti"
 ```
 
+#### Le Funzioni
+
+Le funzioni sono una serie di istruzioni/comandi che possiamo includere per non dover riscrivere codice ricorrentemente.
+
+```PHP
+
+    function my_odd_fnc($value) {
+        if (is_float($value / 2)) {
+            return "DISPARO!";
+        }
+        return "PARO!";
+    }
+    
+    for ($num = 1; $num <= 10; $num++ ) {
+        echo $num . " è " . my_odd_func($num);
+    }
+    
+    // ma il risultato può essere salvato in una variabile
+    
+    $getting = my_odd_fnc(473);
+    echo $getting; // Stamperà "DISPARO!"
+
+```
+
+> Entreremo in merito alle funzioni nella lezione inerente allo Sviluppo pensando in OOP.
+
+#### Require e Include
+
+Un tempo si usava includere tutte le funzioni che andavano usate ricorrentemente. Un esempio qui sotto:
+
+```PHP
+// tools.php
+    function my_odd_fnc($value) {
+        if (is_float($value / 2)) {
+            return "DISPARO!";
+        }
+        return "PARO!";
+    }
+    
+    
+    $getting = my_odd_fnc(473);
+    echo $getting; // Stamperà "DISPARO!"
+
+```
+
+```PHP
+// index.php
+    include 'tools.php';
+    
+    
+    $getting = my_odd_fnc(473);
+    echo $getting; // Stamperà "DISPARO!"
+    
+```
+
+> Entreremo nel dettaglio di Require e Include meglio nella lezione su Composer.
+
+#### GET e POST
+
+Attraverso queste **Variabili Speciali** è possibile accedere ai dati inviati dall'utente.
+
+```PHP
+// index.php GET EXAMPLE
+// http://127.0.0.1/index.php?page=ciao-mondo
+
+    $page = $_GET['page']; // abbiamo salvato i dati dell'utente in una nostra variabile
+    echo str_replace("-", " ", $page); // abbiamo stampato a video "ciao mondo" correggendo l'output con la funzione str_replace, ossia sostituendo tutti i trattini con spazio
+
+```
+
+> Per ricevere i dati da $_POST['campo_user'] necessitiamo di un Form Html, in questo modo dati sensibili non vengono salvati nella cronologia del browser. Un esempio è il Form di Login.
+
+```HTML
+<!-- login.html HTML FORM EXAMPLE -->
+
+    <form action="index.php" method="POST">
+    
+        <input type="text" name="_username" /><br />
+        <input type="password" name="_password" /><br />
+        <input type="submit" value="Entra!" />
+    </form>
+```
+
+**Il file ricevente è la index ed un esempio è mostrato qui sotto:**
+
+```PHP
+// index.php POST EXAMPLE
+// http://127.0.0.1/index.php?page=ciao-mondo
+
+    $username = $_POST['_username']; // abbiamo salvato i dati dell'utente in una nostra variabile
+    echo "Ciao " . ucfirst($username); // abbiamo stampato a video
+
+```
